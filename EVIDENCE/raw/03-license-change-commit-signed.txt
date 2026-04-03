@@ -1,0 +1,18 @@
+﻿commit ce998873f94da5138c049c17ed40f7499dade4ce
+gpg: Signature made Mon Mar 30 14:37:42 2026    
+gpg:                using RSA key B5690EEEBB952194
+gpg: Can't check signature: No public key
+Author: MaojiaSheng <shengmaojia@bytedance.com>
+Date:   Mon Mar 30 14:37:42 2026 +0800
+
+    lisence: change the main lisence to AGPL-3.0 (#1085)
+    
+    * lisence: change the main lisence from Apache-2.0 to AGPL-v3
+    
+    * lisence: change the main lisence from Apache-2.0 to AGPL-v3
+    
+    * lisence: change the main lisence from Apache-2.0 to AGPL-v3
+    
+    ---------
+    
+    Co-authored-by: openviking <openviking@example.com>

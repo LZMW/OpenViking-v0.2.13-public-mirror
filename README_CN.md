@@ -1,3 +1,11 @@
+# 重要公开说明
+
+> 本仓库是上游 `volcengine/OpenViking` 在标签 `v0.2.13` 的历史镜像，代码主体对应提交 `20a25fde5880ee1482eab48280bf33d27d4219ee`。
+> 该版本在上游当时附带的 [LICENSE](./LICENSE) 为 Apache License 2.0。
+> 本镜像不包含 `2026-03-30 14:37:42 +0800` 的提交 `ce998873f94da5138c049c17ed40f7499dade4ce` 及其之后将主项目改为 `AGPL-3.0` 的内容。
+> 本仓库仅新增公开说明与证据文档，不改动这份历史版本的代码主体。
+> 证据入口：[镜像说明](./MIRROR_NOTICE.md) | [证据总索引](./EVIDENCE_INDEX.md) | [公开说明文案](./PUBLIC_STATEMENT.md)
+
 <div align="center">
 <a href="https://openviking.ai/" target="_blank">
   <picture>

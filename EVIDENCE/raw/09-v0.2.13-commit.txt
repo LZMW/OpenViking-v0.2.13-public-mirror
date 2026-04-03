@@ -1,0 +1,1 @@
+﻿20a25fde5880ee1482eab48280bf33d27d4219ee|2026-03-26 13:18:51 +0800|Qin Haojie|fix(openclaw-plugin): harden duplicate registration guard (#974)

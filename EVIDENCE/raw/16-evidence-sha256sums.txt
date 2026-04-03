@@ -1,0 +1,23 @@
+﻿
+Path                                                                                                 Hash                                                            
+----                                                                                                 ----                                                            
+G:\codex\_mirror\OpenViking-v0.2.13-public-mirror\EVIDENCE\raw\01-local-reflog.txt                   FC20E2D9C4BF43EEC518928A062F1C50214F38746E0FAAF0FFDFC0AEDD0488CF
+G:\codex\_mirror\OpenViking-v0.2.13-public-mirror\EVIDENCE\raw\02-license-history.txt                658E9C027CD71EC8C9D804275EFF20F3D51DA78F3002AD40C576B853F31E7009
+G:\codex\_mirror\OpenViking-v0.2.13-public-mirror\EVIDENCE\raw\03-license-change-commit-signed.txt   90E5F5DCF717A5D9F99F791F33355FEB5752F26102D07265007DD7254AB2D7A3
+G:\codex\_mirror\OpenViking-v0.2.13-public-mirror\EVIDENCE\raw\04-local-version-commit-signed.txt    B2BF432FD3EF4DA083318A06424F43515AE64FEDF023018587B13D779187BFAA
+G:\codex\_mirror\OpenViking-v0.2.13-public-mirror\EVIDENCE\raw\05-license-change-commit-summary.txt  44CA1ACB81253D57EE6C4479771696C6AD434DD1C2AD6C936A901BA0BF48D6FC
+G:\codex\_mirror\OpenViking-v0.2.13-public-mirror\EVIDENCE\raw\06-license-change-diff.txt            B400D0B799E57E306C6B610E1372E5D8426C1C43F757EF512F0ED43CC2A3D914
+G:\codex\_mirror\OpenViking-v0.2.13-public-mirror\EVIDENCE\raw\07-license-at-v0.2.13.txt             862AB3D455212617E0C5B1798A6C1E27572FCA6FACD98886E814E987C7B9CAD4
+G:\codex\_mirror\OpenViking-v0.2.13-public-mirror\EVIDENCE\raw\08-license-at-origin-main.txt         EE91FC63DDD63476B7DFEF6C37A16AD509B714C564502E9288338935F45059C1
+G:\codex\_mirror\OpenViking-v0.2.13-public-mirror\EVIDENCE\raw\09-v0.2.13-commit.txt                 64903938C69B73BDAB0B9867F5D5E158241615F7A9A063AA209B8758E043206B
+G:\codex\_mirror\OpenViking-v0.2.13-public-mirror\EVIDENCE\raw\10-tags-containing-license-change.txt 500BBFDACC4A8BBCBDC800B57E55EB37487E8ABBF7155EFF26E91CA3809A0AA5
+G:\codex\_mirror\OpenViking-v0.2.13-public-mirror\EVIDENCE\raw\11-github-repo.json                   EC219FA95927FB68E3525BB49DD2431CB3A7C959B7E167E2562275BEFAC6EC56
+G:\codex\_mirror\OpenViking-v0.2.13-public-mirror\EVIDENCE\raw\12-github-release-v0.2.13.json        0AE034F9A37A954478687AC24A51D7BEAE6670618E619005B06DA3470B2F2F73
+G:\codex\_mirror\OpenViking-v0.2.13-public-mirror\EVIDENCE\raw\13-github-commit-20a25fd.json         F512F069F810C1F9C4D2EE23EA99B791E8F5C1CECAF85F360468C19BCC45627E
+G:\codex\_mirror\OpenViking-v0.2.13-public-mirror\EVIDENCE\raw\14-github-commit-ce99887.json         0BA926E7E26CBD269656D0C21F179C55829FE214965F3B844F4240727B1C7AB1
+G:\codex\_mirror\OpenViking-v0.2.13-public-mirror\EVIDENCE\raw\15-mirror-change-list.txt             8FCF95C29DC5A58D898786C4F0A49B4DD23C41B66746DD6C9B7001E50FB15B6B
+G:\codex\_mirror\OpenViking-v0.2.13-public-mirror\EVIDENCE\raw\16-evidence-sha256sums.txt            4ABCE346B45EBBD5D06BBA53300CC96F10C69D9E39B39A1B7505BB978CD4300B
+G:\codex\_mirror\OpenViking-v0.2.13-public-mirror\EVIDENCE\raw\README.md                             9568E1AF992630C634533FC4A5EA5B00F60D4E4B0BBE540CFA65BBFE2C8C9946
+
+
+

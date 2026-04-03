@@ -1,0 +1,10 @@
+﻿commit 20a25fde5880ee1482eab48280bf33d27d4219ee
+gpg: Signature made Thu Mar 26 13:18:51 2026    
+gpg:                using RSA key B5690EEEBB952194
+gpg: Can't check signature: No public key
+Author: Qin Haojie <qinhaojie.exe@bytedance.com>
+Date:   Thu Mar 26 13:18:51 2026 +0800
+
+    fix(openclaw-plugin): harden duplicate registration guard (#974)
+    
+    Make duplicate plugin registration idempotent across retries and stop/reload flows, and add regression coverage for failure rollback and stale stop handling.

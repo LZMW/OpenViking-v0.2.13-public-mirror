@@ -1,3 +1,10 @@
+# Public Mirror Notice
+
+> This repository is a historical mirror of upstream `volcengine/OpenViking` at tag `v0.2.13`, matching commit `20a25fde5880ee1482eab48280bf33d27d4219ee`.
+> That upstream version carried [Apache License 2.0](./LICENSE) at the time.
+> This mirror excludes commit `ce998873f94da5138c049c17ed40f7499dade4ce` and later main-project changes that switched the upstream main-project license to `AGPL-3.0`.
+> This mirror only adds provenance and evidence documents.
+
 <div align="center">
 
 <a href="https://openviking.ai/" target="_blank">

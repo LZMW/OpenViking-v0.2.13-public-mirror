@@ -1,0 +1,26 @@
+﻿ M README.md
+ M README_CN.md
+ M README_JA.md
+?? EVIDENCE/TIMELINE.md
+?? EVIDENCE/VERIFICATION.md
+?? EVIDENCE/raw/01-local-reflog.txt
+?? EVIDENCE/raw/02-license-history.txt
+?? EVIDENCE/raw/03-license-change-commit-signed.txt
+?? EVIDENCE/raw/04-local-version-commit-signed.txt
+?? EVIDENCE/raw/05-license-change-commit-summary.txt
+?? EVIDENCE/raw/06-license-change-diff.txt
+?? EVIDENCE/raw/07-license-at-v0.2.13.txt
+?? EVIDENCE/raw/08-license-at-origin-main.txt
+?? EVIDENCE/raw/09-v0.2.13-commit.txt
+?? EVIDENCE/raw/10-tags-containing-license-change.txt
+?? EVIDENCE/raw/11-github-repo.json
+?? EVIDENCE/raw/12-github-release-v0.2.13.json
+?? EVIDENCE/raw/13-github-commit-20a25fd.json
+?? EVIDENCE/raw/14-github-commit-ce99887.json
+?? EVIDENCE/raw/15-mirror-change-list.txt
+?? EVIDENCE/raw/16-evidence-sha256sums.txt
+?? EVIDENCE/raw/README.md
+?? EVIDENCE_INDEX.md
+?? MIRROR_NOTICE.md
+?? PUBLIC_STATEMENT.md
+?? PUBLISH_CHECKLIST.md
